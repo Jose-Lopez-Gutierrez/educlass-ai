@@ -1,0 +1,12 @@
+.env
+*.pem
+*.key
+config.yml
+credentials/
+auth.json
+logs/
+node_modules/
+.wwebjs_auth/
+.wwebjs_cache/
+*.tmp
+*~
