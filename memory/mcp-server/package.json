@@ -1,0 +1,10 @@
+{
+  "name": "opencode-memory-mcp",
+  "version": "1.0.0",
+  "description": "MCP server para memoria persistente de opencode raíz",
+  "main": "index.js",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
