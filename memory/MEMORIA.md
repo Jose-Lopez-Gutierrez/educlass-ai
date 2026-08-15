@@ -123,6 +123,9 @@
 - **Entorno de trabajo**: EduClass AI - plataforma de gestión de clases
 - **Preferencias**: Le gusta sistemas robustos, con documentación, y entiende de arquitectura
 
+### 2026-08-15
+- [hecho] Implementadas mejoras de autoconocimiento y expansión: (1) Roadmap completo en /var/www/educlass/proyectos/ROADMAP-MEJORAS.md con 18 completadas, 15 pendientes, 8 futuro. (2) Health check script en ~/.config/opencode/scripts/opencode-health-check.sh — verifica 15 checks (servicios, puertos, disco, memoria, load, breaker, tailscale, errores, cron). (3) MCP PostgreSQL server en ~/.config/opencode/mcp/educlass-db/ — 6 tools (query, list-tables, describe-table, count, schema, recent-activity), 32 tablas, 129 usuarios. (4) Git sync script en ~/.config/opencode/scripts/sync-memory-git.sh — auto-commit memoria a /home/jose/educlass-git. (5) Config opencode.jsonc actualizado con MCP educlass-db.
+- [contexto] Para completar: José necesita ejecutar sudo para: (1) copiar health-check a /usr/local/bin/, (2) agregar 5 cron jobs a /etc/cron.d/educlass (health-check, reflexion semanal, recordatorios memoria). (3) Para MCP GitHub: crear repo, PAT, git remote add origin.
 ### 2026-08-14
 - [hecho] Reflexión semanal generada (Semana 33, 2026)
 - [contexto] Archivo: semana_2026_W33.md
